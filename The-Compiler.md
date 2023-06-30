@@ -1,4 +1,3 @@
-### The compiler
 ##### Using the compiler
 ##### Compile module dependencies
 ##### Compiler Table
